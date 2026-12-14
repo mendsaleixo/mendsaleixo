@@ -3,7 +3,7 @@
 Desenvolvedor ServiceNow júnior, vindo de 17 anos na área da saúde. Hoje estudo e construo com fluxos, portais e automação na plataforma.
 
 ## Portfólio ServiceNow
-- [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio): projeto dos bootcamps da 4MATT, Aoop e meus estudos da plataforma
+- [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio): projetos dos bootcamps da 4MATT e da Aoop e dos meus estudos na plataforma
 - [NexoSpaces](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/nexo-spaces): projeto de treino que resolve no ServiceNow os problemas de uma rede de coworking
 
 ## Antes do ServiceNow
