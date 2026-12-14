@@ -2,13 +2,23 @@
 
 Desenvolvedor ServiceNow júnior, vindo de 17 anos na área da saúde. Hoje estudo e construo com fluxos, portais e automação na plataforma.
 
-## Portfólio ServiceNow
-- [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio): projeto do bootcamp da 4MATT e meus estudos da plataforma
-- [NexoSpaces](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/nexo-spaces): projeto de treino que resolve no ServiceNow os problemas de uma rede de coworking
+## ServiceNow (atual)
+
+Meus projetos na plataforma ficam no repositório [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio), cada um com documentação e update sets.
+
+| Projeto | O que é | Tecnologias | Ano |
+|---|---|---|---|
+| [NexoSpaces](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/nexo-spaces) | Projeto de treino que resolve no ServiceNow os problemas de uma rede de coworking (em construção) | Aplicação escopada, ITIL, Flow Designer, Service Portal | 2026 |
+| [AuMiau Pet Shop](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/aumiau-virada-servicenow) | Projeto final do Bootcamp Virada ServiceNow, da 4MATT | Aplicação escopada, Service Catalog, Record Producer, Flow Designer, Service Portal | 2026 |
+| [Portal de Reparo de Computadores](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/portal-reparo-computador) | Pedido de reparo de equipamentos, da solicitação ao encerramento (em desenvolvimento) | Flow Designer, IntegrationHub, Script Includes, GlideAjax | 2026 |
+| [Estudos para a CSA](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/estudos-csa) | Material de estudo para a certificação, por bloco da prova | | 2026 |
 
 ## Antes do ServiceNow
-- [SIIMA](https://github.com/mendsaleixo/siima): registro de encalhes de mamíferos marinhos, feito com mentoria (2025 a 2026)
-- Santander Coders, Front-end (2024): Módulo 1 · Módulo 2 · Módulo 3 · Módulo 4 · Módulo 5 · Módulo 6
-- Estudos de 2025: JavaScript · APIs · React e TypeScript · Full Stack Open
+
+| Projeto | O que é | Tecnologias | Ano |
+|---|---|---|---|
+| [SIIMA](https://github.com/mendsaleixo/siima) | Registro de encalhes de mamíferos marinhos, feito com mentoria | TypeScript | 2025 a 2026 |
+| Santander Coders, Front-end | Seis módulos, cada um com projeto final: Módulo 1 · Módulo 2 · Módulo 3 · Módulo 4 · [Módulo 5](https://github.com/mendsaleixo/ToDoList_Angular) · Módulo 6 | HTML, CSS, JavaScript, TypeScript, Angular | 2024 |
+| Estudos de 2025 | [APIs](https://github.com/mendsaleixo/estudos-APIs) · [React e TypeScript](https://github.com/mendsaleixo/react-typescript-shopping-cart) · [Full Stack Open](https://github.com/mendsaleixo/fullstack-open-solutions) | JavaScript, React, TypeScript | 2025 |
 
 [LinkedIn](https://www.linkedin.com/in/mendelson-aleixo)
