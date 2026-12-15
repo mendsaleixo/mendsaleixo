@@ -4,7 +4,7 @@ Desenvolvedor ServiceNow júnior, vindo de 17 anos na área da saúde. Hoje estu
 
 ## ServiceNow (atual)
 
-Meus projetos na plataforma ficam no repositório [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio), cada um com documentação e update sets.
+Cada projeto tem documentação e os arquivos para importar num PDI, reunidos no repositório [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio).
 
 | Projeto | O que é | Tecnologias | Ano |
 |---|---|---|---|
@@ -14,6 +14,8 @@ Meus projetos na plataforma ficam no repositório [servicenow-portfolio](https:/
 | [NexoSpaces](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/nexo-spaces) | Projeto de treino que resolve no ServiceNow os problemas de uma rede de coworking (em construção) | Aplicação escopada, ITIL, Flow Designer, Service Portal | 2026 |
 | [Portal de Reparo de Computadores](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/portal-reparo-computador) | Pedido de reparo de equipamentos, da solicitação ao encerramento (em desenvolvimento) | Flow Designer, IntegrationHub, Script Includes, GlideAjax | 2026 |
 | [Estudos para a CSA](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/estudos-csa) | Material de estudo para a certificação, por bloco da prova | | 2026 |
+
+Certificações: micro-certifications ServiceNow em Welcome to ServiceNow, Flows e Integration Hub. CSA em preparação.
 
 ## Antes do ServiceNow
 
