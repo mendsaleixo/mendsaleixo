@@ -2,18 +2,24 @@
 
 Desenvolvedor ServiceNow júnior, vindo de 17 anos na área da saúde. Hoje estudo e construo com fluxos, portais e automação na plataforma.
 
-## ServiceNow (atual)
+## Desafios de bootcamp
 
-A documentação e o código de cada projeto estão no repositório [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio) ou no repositório próprio do projeto.
-
-| Projeto | O que é | Tecnologias | Ano |
+| Projeto | Bootcamp | Tecnologias | Ano |
 |---|---|---|---|
-| [Mentorship Program](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/mentorship-program-aoop) | Desafio do 14º Bootcamp Shark, da Aoop | Employee Center, Record Producer, Flow Designer, ACLs | 2026 |
-| [AuMiau Pet Shop](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/aumiau-virada-servicenow) | Projeto final do Bootcamp Virada ServiceNow 2, da 4MATT | Aplicação escopada, Service Catalog, Record Producer, Flow Designer, Service Portal | 2026 |
-| [Toy Store](https://github.com/mendsaleixo/sn-toy-store) | Projeto final do Bootcamp Virada ServiceNow 1, da 4MATT, reconstruído com Source Control | Aplicação escopada, Flow Designer, REST Message, Service Portal, Workspace | 2026 |
-| [NexoSpaces](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/nexo-spaces) | Projeto de treino que resolve no ServiceNow os problemas de uma rede de coworking (em construção) | Aplicação escopada, ITIL, Flow Designer, Service Portal | 2026 |
-| [Portal de Reparo de Computadores](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/portal-reparo-computador) | Pedido de reparo de equipamentos, da solicitação ao encerramento (em desenvolvimento) | Flow Designer, IntegrationHub, Script Includes, GlideAjax | 2026 |
-| [Estudos para a CSA](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/estudos-csa) | Material de estudo para a certificação, por bloco da prova | | 2026 |
+| [Mentorship Program](https://github.com/mendsaleixo/sn-mentorship-program) | 14º Bootcamp Shark · Aoop | Employee Center, Record Producer, Flow Designer, ACLs | 2026 |
+| [AuMiau Pet Shop](https://github.com/mendsaleixo/sn-aumiau) | Virada ServiceNow 2 · 4MATT | Aplicação escopada, Service Catalog, Record Producer, Flow Designer, Service Portal | 2026 |
+| [Toy Store](https://github.com/mendsaleixo/sn-toy-store) | Virada ServiceNow 1 · 4MATT | Source Control, Flow Designer, REST Message, Service Portal, Workspace | 2026 |
+
+## Projetos próprios
+
+| Projeto | O que é | Tecnologias | Status |
+|---|---|---|---|
+| [NexoSpaces](https://github.com/mendsaleixo/sn-nexospaces) | Projeto pessoal: ITSM para uma rede de coworking | Aplicação escopada, ITIL, Source Control, GlideAjax | Em construção |
+| [Portal de Reparo de Computadores](https://github.com/mendsaleixo/sn-portal-reparo) | Projeto de treino: pedido de reparo, do portal ao encerramento | Flow Designer, IntegrationHub, Script Includes, GlideAjax | Em desenvolvimento |
+
+## Estudos
+
+[servicenow-estudos](https://github.com/mendsaleixo/servicenow-estudos): preparação para a CSA e fundamentos de desenvolvimento na plataforma.
 
 Certificações: micro-certifications ServiceNow em Welcome to ServiceNow, Flows e Integration Hub. CSA em preparação.
 
