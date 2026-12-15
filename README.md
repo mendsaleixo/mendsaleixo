@@ -8,8 +8,10 @@ Meus projetos na plataforma ficam no repositório [servicenow-portfolio](https:/
 
 | Projeto | O que é | Tecnologias | Ano |
 |---|---|---|---|
+| [Mentorship Program](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/mentorship-program-aoop) | Desafio do 14º Bootcamp Shark, da Aoop | Employee Center, Record Producer, Flow Designer, ACLs | 2026 |
+| [AuMiau Pet Shop](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/aumiau-virada-servicenow) | Projeto final do Bootcamp Virada ServiceNow 2, da 4MATT | Aplicação escopada, Service Catalog, Record Producer, Flow Designer, Service Portal | 2026 |
+| [Toy Store](https://github.com/mendsaleixo/sn-toy-store) | Projeto final do Bootcamp Virada ServiceNow 1, da 4MATT, reconstruído com Source Control | Aplicação escopada, Flow Designer, REST Message, Service Portal, Workspace | 2026 |
 | [NexoSpaces](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/nexo-spaces) | Projeto de treino que resolve no ServiceNow os problemas de uma rede de coworking (em construção) | Aplicação escopada, ITIL, Flow Designer, Service Portal | 2026 |
-| [AuMiau Pet Shop](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/aumiau-virada-servicenow) | Projeto final do Bootcamp Virada ServiceNow, da 4MATT | Aplicação escopada, Service Catalog, Record Producer, Flow Designer, Service Portal | 2026 |
 | [Portal de Reparo de Computadores](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/projetos/portal-reparo-computador) | Pedido de reparo de equipamentos, da solicitação ao encerramento (em desenvolvimento) | Flow Designer, IntegrationHub, Script Includes, GlideAjax | 2026 |
 | [Estudos para a CSA](https://github.com/mendsaleixo/servicenow-portfolio/tree/main/estudos-csa) | Material de estudo para a certificação, por bloco da prova | | 2026 |
 
