@@ -4,7 +4,7 @@ Desenvolvedor ServiceNow júnior, vindo de 17 anos na área da saúde. Hoje estu
 
 ## ServiceNow (atual)
 
-Cada projeto tem documentação e os arquivos para importar num PDI, reunidos no repositório [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio).
+A documentação e o código de cada projeto estão no repositório [servicenow-portfolio](https://github.com/mendsaleixo/servicenow-portfolio) ou no repositório próprio do projeto.
 
 | Projeto | O que é | Tecnologias | Ano |
 |---|---|---|---|
